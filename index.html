@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bun API Starter - One-Click REST API Deployment</title>
+<meta name="description" content="Deploy a production-ready Bun + Hono + PostgreSQL REST API with JWT auth on Railway in one click. Free PostgreSQL included.">
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #0d1117; color: #c9d1d9; line-height: 1.6; }
+.container { max-width: 960px; margin: 0 auto; padding: 40px 20px; }
+h1 { font-size: 2.5rem; margin-bottom: 8px; color: #e6edf3; }
+h2 { font-size: 1.6rem; margin: 30px 0 12px; color: #e6edf3; }
+p { color: #8b949e; margin-bottom: 16px; font-size: 1.1rem; }
+.cta { background: #238636; color: #fff; border: none; border-radius: 8px; padding: 14px 28px; font-size: 1.1rem; display: inline-block; text-decoration: none; font-weight: 600; margin: 8px 4px; }
+.cta:hover { background: #2ea043; }
+.cta-sm { padding: 10px 20px; font-size: 0.95rem; }
+.card { background: #161b22; border: 1px solid #30363d; border-radius: 8px; padding: 20px; margin-bottom: 16px; }
+.card h3 { font-size: 1.2rem; margin-bottom: 4px; color: #e6edf3; }
+.card .desc { color: #8b949e; font-size: 0.9rem; margin-bottom: 4px; }
+.card .tag { display: inline-block; background: #1f6feb22; color: #58a6ff; padding: 2px 8px; border-radius: 4px; font-size: 0.75rem; margin: 0 4px 4px 0; }
+.tag-earn { background: #23863622; color: #3fb950; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px; }
+.footer { text-align: center; color: #484f58; font-size: 0.85rem; margin-top: 40px; padding-top: 20px; border-top: 1px solid #21262d; }
+a { color: #58a6ff; text-decoration: none; }
+a:hover { text-decoration: underline; }
+.badge { display: inline-block; background: #238636; color: #fff; padding: 3px 10px; border-radius: 4px; font-size: 0.8rem; margin-right: 6px; }
+.badge-live { background: #1f6feb; color: #58a6ff; }
+.badge-ready { background: #d29922; color: #d29922; }
+pre { background: #0d1117; border: 1px solid #30363d; border-radius: 6px; padding: 12px; overflow-x: auto; font-size: 0.85rem; }
+</style>
+</head>
+<body>
+<div class="container">
+  <h1>⚡ Railway Template Suite</h1>
+  <p style="font-size:1.2rem;color:#e6edf3;">
+    Production-grade templates. Deploy in one click. <span style="color:#3fb950;">Earn 25% kickback on usage.</span>
+  </p>
+
+  <div style="text-align:center;margin:24px 0;">
+    <span class="badge badge-live">1 LIVE</span>
+    <span class="badge badge-ready">3 READY</span>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <h3>🚀 Bun API Starter</h3>
+      <div class="desc">Bun + Hono + Drizzle + PostgreSQL + JWT auth</div>
+      <p style="margin-top:8px;font-size:0.9rem;">REST API with register/login, health checks, rate limiting, CORS. Fully typed.</p>
+      <div style="margin-top:8px;">
+        <span class="tag">Starters</span>
+        <span class="tag tag-earn">25% kickback</span>
+      </div>
+      <div style="margin-top:12px;">
+        <a href="https://railway.com/deploy/calm-warm" class="cta cta-sm">Deploy →</a>
+        <a href="https://bun-api-starter-production.up.railway.app" style="font-size:0.85rem;">Live Demo ↗</a>
+        <a href="https://github.com/nhwaani/bun-api-starter" style="font-size:0.85rem;">GitHub</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>🔗 Webhook Inspector</h3>
+      <div class="desc">Self-hosted RequestBin alternative. Bun + PostgreSQL.</div>
+      <p style="margin-top:8px;font-size:0.9rem;">Create webhook endpoints, inspect every HTTP request in real time. Dark theme dashboard.</p>
+      <div style="margin-top:8px;">
+        <span class="tag">Starters</span>
+        <span class="tag tag-earn">25% kickback</span>
+      </div>
+      <div style="margin-top:12px;">
+        <span style="color:#d29922;">Publishing in ~23h</span>
+        <a href="https://github.com/nhwaani/webhook-inspector" style="font-size:0.85rem;margin-left:8px;">GitHub</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>🔗 URL Shortener</h3>
+      <div class="desc">Self-hosted URL shortener with click analytics. Bun + PostgreSQL.</div>
+      <p style="margin-top:8px;font-size:0.9rem;">Create short URLs, track clicks, web UI dashboard. API and redirect.</p>
+      <div style="margin-top:8px;">
+        <span class="tag">Starters</span>
+        <span class="tag tag-earn">25% kickback</span>
+      </div>
+      <div style="margin-top:12px;">
+        <span style="color:#d29922;">Publishing in ~47h</span>
+        <a href="https://github.com/nhwaani/url-shortener" style="font-size:0.85rem;margin-left:8px;">GitHub</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>📸 Screenshot API</h3>
+      <div class="desc">Capture webpage screenshots via REST API. Bun + Playwright Chromium.</div>
+      <p style="margin-top:8px;font-size:0.9rem;">Heavy compute per request — POST a URL, get a PNG. API key auth.</p>
+      <div style="margin-top:8px;">
+        <span class="tag">Starters</span>
+        <span class="tag tag-earn">25% kickback (HIGH)</span>
+      </div>
+      <div style="margin-top:12px;">
+        <span style="color:#d29922;">Publishing in ~71h</span>
+        <a href="https://github.com/nhwaani/screenshot-api" style="font-size:0.85rem;margin-left:8px;">GitHub</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="card" style="margin-top:20px;">
+    <h3>⚡ Deploy in one click</h3>
+    <p>Click Deploy, Railway creates the project with PostgreSQL. No config needed. JWT_SECRET and DATABASE_URL auto-configured.</p>
+    <pre>curl -X POST https://your-app.railway.app/auth/register \
+  -H "Content-Type: application/json" \
+  -d '{"email":"user@test.com","password":"pass123","name":"You"}'</pre>
+    <div style="margin-top:12px;">
+      <a href="https://railway.com/deploy/calm-warm" class="cta">Deploy Bun API Starter →</a>
+    </div>
+  </div>
+
+  <div class="footer">
+    <p style="margin-bottom:4px;">
+      <strong>Earn 25% kickback</strong> — every deployer generates recurring revenue.
+    </p>
+    <p style="margin-bottom:4px;">
+      New to Railway? <a href="https://railway.com?referralCode=kQklqx">Sign up and get $20 in credits →</a>
+    </p>
+    <p>
+      <a href="https://github.com/nhwaani">nhwaani</a> · MIT
+    </p>
+  </div>
+</div>
+</body>
+</html>
